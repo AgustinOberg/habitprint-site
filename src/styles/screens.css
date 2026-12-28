@@ -1,0 +1,66 @@
+/* The cards are together before they open, and they lean out of their list. */
+.screens {
+  overflow: clip;
+  padding-block: clamp(72px, 9vw, 150px);
+}
+
+.screens .words {
+  grid-template-columns: 1fr;
+}
+
+.shots {
+  display: flex;
+  gap: clamp(20px, 3vw, 48px);
+  margin-top: clamp(12px, 2vw, 40px);
+  padding: 32px var(--side) 64px;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  scroll-padding-inline: var(--side);
+  scrollbar-width: none;
+}
+
+.shots::-webkit-scrollbar {
+  display: none;
+}
+
+.shots li {
+  position: relative;
+  flex: none;
+  display: grid;
+  gap: 18px;
+  width: clamp(236px, 21vw, 340px);
+  scroll-snap-align: center;
+  will-change: transform;
+  font-family: var(--display);
+}
+
+/* The phone is only the line around its screen. */
+.shots img {
+  border-radius: 15% / 6.9%;
+  box-shadow: 0 0 0 7px var(--ink);
+}
+
+.shots li::before {
+  content: '';
+  position: absolute;
+  top: 1.6%;
+  left: 50%;
+  width: 28%;
+  aspect-ratio: 3.4;
+  border-radius: 99px;
+  background: #000;
+  transform: translateX(-50%);
+}
+
+/* A phone shows one card in the middle, and the edge of the next one. */
+@media (max-width: 760px) {
+  .shots {
+    --card: 64vw;
+    gap: 36px;
+    padding-inline: calc(50vw - var(--card) / 2);
+  }
+
+  .shots li {
+    width: var(--card);
+  }
+}

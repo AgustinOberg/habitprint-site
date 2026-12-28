@@ -1,0 +1,252 @@
+@font-face {
+  font-family: 'Dela Gothic One';
+  src: url('DelaGothicOne-Regular.ttf');
+  font-display: swap;
+}
+
+:root {
+  --display: 'Dela Gothic One', 'Arial Black', sans-serif;
+  --side: clamp(20px, 4.4vw, 72px);
+  --fall: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --out: cubic-bezier(0.16, 1, 0.3, 1);
+  --pad-height: calc(76px + env(safe-area-inset-bottom));
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font:
+    500 clamp(18px, 1.15vw, 23px) / 1.5 -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
+  background: #ff8b3d;
+  -webkit-tap-highlight-color: transparent;
+}
+
+ul,
+ol {
+  list-style: none;
+  padding: 0;
+}
+
+svg {
+  display: block;
+  fill: currentColor;
+  overflow: visible;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+}
+
+button,
+a,
+label,
+summary {
+  touch-action: manipulation;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 4px;
+}
+
+/* Everything on a paper is drawn with its ink. Papers reach the edges and touch each other. */
+.paper {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.paper ::selection {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.huge,
+.huge-ish,
+.title {
+  font-family: var(--display);
+  font-weight: 400;
+  text-wrap: balance;
+}
+
+.huge {
+  font-size: clamp(3.2rem, 9vw, 11.5rem);
+  line-height: 0.98;
+  letter-spacing: -0.015em;
+}
+
+.huge-ish {
+  font-size: clamp(2.6rem, 6.2vw, 7.4rem);
+  line-height: 1.02;
+  letter-spacing: -0.01em;
+}
+
+.title {
+  font-size: clamp(1.45rem, 2.2vw, 2.3rem);
+  line-height: 1.14;
+}
+
+.lead {
+  font-size: clamp(1.2rem, 1.65vw, 1.6rem);
+  line-height: 1.38;
+}
+
+.small {
+  font-size: 14px;
+}
+
+/* A heading at the left and what explains it at the right. */
+.words {
+  display: grid;
+  grid-template-columns: 1fr minmax(280px, 27vw);
+  gap: 32px 6vw;
+  align-items: end;
+  padding-inline: var(--side);
+}
+
+.aside {
+  display: grid;
+  gap: 14px;
+  justify-items: start;
+}
+
+/* What a finger presses is round. This one is only for playing, so it has the tone of its paper. */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 0 26px;
+  border-radius: 999px;
+  background: var(--tint);
+  color: var(--ink);
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+  transition: transform 160ms var(--out);
+}
+
+.pill:active {
+  transform: scale(0.97);
+}
+
+.shared {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+
+.print {
+  width: 100%;
+  transform: rotate(var(--tilt, 0deg));
+}
+
+.burst {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px var(--side);
+}
+
+.bar a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.bar nav {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  font-weight: 600;
+}
+
+.bar nav a {
+  text-decoration: none;
+}
+
+.bar nav a:not(.cta):hover {
+  text-decoration: underline;
+}
+
+.mark {
+  gap: 10px;
+  font-family: var(--display);
+  font-size: 20px;
+  text-decoration: none;
+}
+
+.mark svg {
+  width: 30px;
+}
+
+@media (max-width: 760px) {
+  .huge {
+    font-size: 15vw;
+  }
+
+  .huge-ish {
+    font-size: 10.4vw;
+  }
+
+  .words {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .bar nav {
+    gap: 5vw;
+  }
+
+  .mark {
+    font-size: min(20px, 5vw);
+  }
+
+  /* The large one is right below. */
+  .bar .cta {
+    display: none;
+  }
+}

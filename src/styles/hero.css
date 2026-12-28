@@ -1,0 +1,79 @@
+.hero {
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+}
+
+.hero-stage {
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 5vw;
+  align-items: center;
+  padding: 8px calc(var(--side) + 1.4vw) clamp(52px, 5.6vw, 86px) var(--side);
+}
+
+.hero-words {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(20px, 2.2vw, 36px);
+}
+
+.hero .huge {
+  font-size: clamp(3rem, min(8.4vw, 15svh), 11rem);
+}
+
+.hero .lead {
+  max-width: 27em;
+}
+
+.hero :is(.lead, .stores) {
+  animation: rise 560ms 420ms var(--out) backwards;
+}
+
+.hero .stores {
+  animation-delay: 520ms;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(26px);
+  }
+}
+
+@media (max-width: 1000px) {
+  .hero .huge {
+    font-size: 7.2vw;
+  }
+}
+
+@media (max-width: 760px) {
+  .hero-stage {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    padding: 4px var(--side) 72px;
+  }
+
+  .hero-words {
+    gap: 18px;
+  }
+
+  .hero .huge {
+    font-size: 14.6vw;
+  }
+
+  /* Its words are wider, and they need three lines too. */
+  .hero .huge:lang(en) {
+    font-size: 12.8vw;
+  }
+
+  .hero .lead {
+    font-size: 18px;
+  }
+
+  /* On a phone its own store is enough, and the other one is still at the end of the page. */
+  .hero .cta.is-quiet {
+    display: none;
+  }
+}

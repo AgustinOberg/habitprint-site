@@ -1,0 +1,38 @@
+.year {
+  padding-top: clamp(72px, 9vw, 150px);
+}
+
+.year-total {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px 6vw;
+  margin-top: clamp(28px, 3.4vw, 56px);
+  padding-inline: var(--side);
+}
+
+.year-count {
+  font: 400 clamp(5rem, 13vw, 16rem) / 1.06 var(--display);
+  letter-spacing: -0.015em;
+}
+
+.year-total .title {
+  white-space: nowrap;
+}
+
+.quilt {
+  display: block;
+  width: 100%;
+  height: clamp(420px, 62svh, 760px);
+  /* A part of a pixel would leave a line of paper under it. */
+  margin-bottom: -1px;
+  margin-top: clamp(36px, 4.4vw, 72px);
+}
+
+@media (max-width: 760px) {
+  .year-count {
+    display: block;
+    font-size: 25vw;
+  }
+}

@@ -1,0 +1,272 @@
+.phone {
+  /* As tall as the screen lets it be, with the measures of a real one. */
+  --phone: clamp(264px, calc((100svh - 236px) * 0.46), 392px);
+  display: grid;
+  justify-items: center;
+  gap: 24px;
+}
+
+.phone figcaption {
+  font-weight: 700;
+  text-align: center;
+  text-wrap: balance;
+  animation: rise 560ms 700ms var(--out) backwards;
+}
+
+/* The phone is only the line around its screen. */
+.phone-body {
+  container-type: inline-size;
+  width: var(--phone);
+  border-radius: 15% / 6.9%;
+  box-shadow: 0 0 0 8px var(--ink);
+  animation: stand 900ms 120ms var(--out) backwards;
+}
+
+.phone-screen {
+  position: relative;
+  aspect-ratio: 506 / 1100;
+  overflow: hidden;
+  border-radius: 15cqw;
+  font-family: var(--display);
+}
+
+.phone-screen::before {
+  content: '';
+  position: absolute;
+  top: 3.4cqw;
+  left: 36%;
+  width: 28%;
+  aspect-ratio: 3.4;
+  border-radius: 99px;
+  background: #000;
+}
+
+.phone-top {
+  height: 41cqw;
+  padding: 5.4cqw 5cqw 0;
+}
+
+.phone-time {
+  display: block;
+  padding-left: 6cqw;
+  font:
+    600 4.6cqw / 1 -apple-system,
+    BlinkMacSystemFont,
+    Roboto,
+    sans-serif;
+}
+
+.phone-left {
+  padding-top: 13cqw;
+  font-size: 10.4cqw;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+[data-day-left] {
+  display: inline-block;
+  transform-origin: left center;
+}
+
+[data-day-left].is-changing {
+  animation: arrive 340ms var(--fall);
+}
+
+.phone-tiles {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.phone-tile {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 11cqw;
+  grid-template-rows: 11cqw;
+  gap: 3cqw 2cqw;
+  align-content: start;
+  height: 54cqw;
+  padding: 3.8cqw 3.6cqw;
+}
+
+.phone-tile b {
+  align-self: center;
+  font-weight: 400;
+  font-size: 4.4cqw;
+  line-height: 1.12;
+}
+
+.phone-tile .seal {
+  position: static;
+}
+
+/* The whole paper can be pressed, and not only its seal. */
+.phone-tile .seal::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.month {
+  grid-column: span 2;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+}
+
+.month i {
+  aspect-ratio: 1;
+  padding: 0.5cqw;
+}
+
+.month .dot::after {
+  width: 0.9cqw;
+  height: 0.9cqw;
+}
+
+.phone-pad {
+  position: absolute;
+  inset: auto 0 0;
+  display: flex;
+  align-items: center;
+  gap: 3.6cqw;
+  height: 21cqw;
+  padding: 0 4.6cqw 5cqw 5cqw;
+  /* The corners of the screen are not cut while the finger moves, so the bar has its own. */
+  border-radius: 7cqw 7cqw 15cqw 15cqw;
+  background: #0b0b0c;
+  color: #8a8a8d;
+  font-size: 4.2cqw;
+}
+
+.phone-pad b {
+  color: #fff;
+  font-weight: 400;
+}
+
+.phone-pad i {
+  width: 10.4cqw;
+  height: 10.4cqw;
+  margin-left: auto;
+  border-radius: 50%;
+  background:
+    linear-gradient(#0b0b0c, #0b0b0c) center / 3.8cqw 0.8cqw no-repeat,
+    linear-gradient(#0b0b0c, #0b0b0c) center / 0.8cqw 3.8cqw no-repeat,
+    #fff;
+}
+
+.finger {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 15cqw;
+  height: 15cqw;
+  border-radius: 50%;
+  background: rgb(11 11 12 / 0.26);
+  box-shadow: inset 0 0 0 0.7cqw rgb(255 255 255 / 0.85);
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(44cqw, 190cqw);
+  transition:
+    transform 560ms cubic-bezier(0.5, 0, 0.16, 1),
+    opacity 240ms;
+}
+
+.finger.is-shown {
+  opacity: 1;
+}
+
+/* A day of the past, and the one of today, which is a dot until it is done. */
+.dot {
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.dot::after {
+  content: '';
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--tint);
+}
+
+.today .print {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+}
+
+.month .today .print {
+  inset: 0.5cqw;
+  width: calc(100% - 1cqw);
+}
+
+.today.is-printed .print {
+  opacity: 1;
+  animation: print-day 420ms 160ms var(--fall) backwards;
+}
+
+.today.is-printed::after {
+  opacity: 0;
+}
+
+/* The past prints itself, day after day. */
+.is-live .phone:not(.has-landed) .month i:not(.dot) .print {
+  opacity: 0;
+}
+
+.is-live .phone.has-landed .month i:not(.dot) .print {
+  animation: print-day 380ms calc(500ms + var(--tile) * 70ms + var(--day) * 22ms) var(--fall)
+    backwards;
+}
+
+/* The last habit of the day is felt by the whole phone. */
+.phone.is-complete .phone-body {
+  animation: nod 520ms 120ms ease-out;
+}
+
+@keyframes print-day {
+  from {
+    opacity: 0;
+    transform: rotate(var(--tilt, 0deg)) scale(2.1);
+  }
+}
+
+@keyframes arrive {
+  from {
+    opacity: 0;
+    transform: scale(1.12);
+  }
+}
+
+@keyframes stand {
+  from {
+    opacity: 0;
+    transform: translateY(90px) rotate(5deg);
+  }
+}
+
+@keyframes nod {
+  0%,
+  100% {
+    transform: none;
+  }
+  22% {
+    transform: rotate(-1.8deg) scale(1.012);
+  }
+  48% {
+    transform: rotate(1.3deg);
+  }
+  74% {
+    transform: rotate(-0.6deg);
+  }
+}
+
+@media (max-width: 760px) {
+  .phone {
+    --phone: min(76vw, 340px);
+  }
+
+  .phone figcaption {
+    order: -1;
+  }
+}

@@ -1,0 +1,21 @@
+/* It is drawn over the end of the paper before it, and takes no room of its own. */
+.tide {
+  --height: clamp(52px, 8vw, 128px);
+  position: relative;
+  z-index: 1;
+  height: var(--height);
+  margin-top: calc(var(--height) * -1);
+  color: var(--paper);
+  pointer-events: none;
+}
+
+/* Lower where there is little room before it: under the phone, and under a habit that can be pressed. */
+:is(.hero, .day) + .tide {
+  --height: clamp(40px, 4.4vw, 68px);
+}
+
+.tide svg {
+  width: 100%;
+  /* A part of a pixel would leave a line between the edge and its paper. */
+  height: calc(100% + 1px);
+}

@@ -1,0 +1,83 @@
+/* A title is printed word by word. */
+.word {
+  display: inline-block;
+}
+
+.is-live [data-lands] .word {
+  opacity: 0;
+}
+
+.is-live .has-landed .word,
+.hero h1 .word {
+  opacity: 1;
+  animation: print-word 440ms calc(var(--word) * 70ms + var(--wait, 0ms)) var(--out) backwards;
+}
+
+@keyframes print-word {
+  0% {
+    opacity: 0;
+    transform: scale(1.5) rotate(-5deg);
+  }
+  45% {
+    opacity: 1;
+    transform: scale(0.95) rotate(0.6deg);
+  }
+  70% {
+    transform: scale(1.02);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+/* The number of a step is a seal of its own. */
+.step {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.36em;
+  align-items: start;
+}
+
+.step-number {
+  display: grid;
+  place-items: center;
+  width: 1.36em;
+  height: 1.36em;
+  margin-top: -0.14em;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 400;
+  font-size: 0.74em;
+  line-height: 1;
+}
+
+.is-live [data-lands]:not(.has-landed) .step-number {
+  opacity: 0;
+}
+
+.is-live .has-landed .step-number {
+  animation: land-number 520ms var(--fall) backwards;
+}
+
+.step {
+  --wait: 180ms;
+}
+
+@keyframes land-number {
+  from {
+    opacity: 0;
+    transform: scale(0.2) rotate(-70deg);
+  }
+}
+
+@media (max-width: 760px) {
+  .step {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .step-number {
+    margin-top: 0;
+  }
+}

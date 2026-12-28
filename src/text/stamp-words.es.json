@@ -1,0 +1,1817 @@
+{
+  "fillerWords": "a al antes con de del dejar despues el en hacer ir la las lo los mas me menos mi mis no o para por que se sin su todos tomar un una usar y",
+  "subjects": [
+    {
+      "id": "dumbbell",
+      "name": "Mancuerna",
+      "words": "gimnasio pesas fuerza entrenar",
+      "firstWords": "entrenar entrenamiento gimnasio gym pesas ejercicio flexiones sentadillas plancha abdominales"
+    },
+    {
+      "id": "shoe",
+      "name": "Zapatilla",
+      "words": "correr trotar zapatillas cardio",
+      "firstWords": ""
+    },
+    {
+      "id": "runner",
+      "name": "Persona corriendo",
+      "words": "correr trotar running maratón cardio",
+      "firstWords": "correr trotar running"
+    },
+    {
+      "id": "walker",
+      "name": "Persona caminando",
+      "words": "caminar pasos paseo",
+      "firstWords": "caminar caminata pasos"
+    },
+    {
+      "id": "footprints",
+      "name": "Pisadas",
+      "words": "caminar pasos descalzo",
+      "firstWords": ""
+    },
+    {
+      "id": "bike",
+      "name": "Bicicleta",
+      "words": "bici ciclismo pedalear andar",
+      "firstWords": "bici bicicleta ciclismo pedalear"
+    },
+    {
+      "id": "cyclist",
+      "name": "Ciclista",
+      "words": "bici ciclismo pedalear spinning",
+      "firstWords": ""
+    },
+    {
+      "id": "swimmer",
+      "name": "Nadador",
+      "words": "nadar natación pileta agua",
+      "firstWords": "nadar natación pileta"
+    },
+    {
+      "id": "pool",
+      "name": "Pileta",
+      "words": "nadar natación piscina agua",
+      "firstWords": ""
+    },
+    {
+      "id": "stretch",
+      "name": "Brazos abiertos",
+      "words": "estirar elongar movilidad yoga pilates",
+      "firstWords": "estirar elongar estiramiento pilates movilidad"
+    },
+    {
+      "id": "taiChi",
+      "name": "Taichí",
+      "words": "yoga pilates equilibrio artes marciales",
+      "firstWords": ""
+    },
+    {
+      "id": "hiker",
+      "name": "Persona de caminata",
+      "words": "trekking senderismo montaña caminar",
+      "firstWords": ""
+    },
+    {
+      "id": "mountain",
+      "name": "Montaña",
+      "words": "trekking escalar senderismo",
+      "firstWords": ""
+    },
+    {
+      "id": "fist",
+      "name": "Puño",
+      "words": "fuerza poder luchar",
+      "firstWords": ""
+    },
+    {
+      "id": "boxingGlove",
+      "name": "Guante de box",
+      "words": "boxeo pelear kickboxing",
+      "firstWords": ""
+    },
+    {
+      "id": "ball",
+      "name": "Pelota de fútbol",
+      "words": "fulbito partido gol",
+      "firstWords": "fútbol fulbito"
+    },
+    {
+      "id": "basketball",
+      "name": "Pelota de básquet",
+      "words": "basket cancha aro",
+      "firstWords": ""
+    },
+    {
+      "id": "volleyball",
+      "name": "Pelota de vóley",
+      "words": "volley playa",
+      "firstWords": ""
+    },
+    {
+      "id": "tennisBall",
+      "name": "Pelota de tenis",
+      "words": "pádel paddle raqueta",
+      "firstWords": ""
+    },
+    {
+      "id": "racquet",
+      "name": "Raqueta",
+      "words": "tenis pádel paddle squash bádminton",
+      "firstWords": "tenis pádel paddle"
+    },
+    {
+      "id": "pingPong",
+      "name": "Paleta de ping pong",
+      "words": "tenis de mesa",
+      "firstWords": ""
+    },
+    {
+      "id": "football",
+      "name": "Fútbol americano",
+      "words": "rugby nfl",
+      "firstWords": ""
+    },
+    {
+      "id": "baseball",
+      "name": "Pelota de béisbol",
+      "words": "sóftbol",
+      "firstWords": ""
+    },
+    {
+      "id": "bowling",
+      "name": "Bola de bowling",
+      "words": "bolos",
+      "firstWords": ""
+    },
+    {
+      "id": "golf",
+      "name": "Pelota de golf",
+      "words": "golf",
+      "firstWords": ""
+    },
+    {
+      "id": "hockey",
+      "name": "Palos de hockey",
+      "words": "patín",
+      "firstWords": ""
+    },
+    {
+      "id": "skier",
+      "name": "Esquiador",
+      "words": "esquí nieve",
+      "firstWords": ""
+    },
+    {
+      "id": "snowboarder",
+      "name": "Persona en snowboard",
+      "words": "nieve",
+      "firstWords": ""
+    },
+    {
+      "id": "thrower",
+      "name": "Persona lanzando",
+      "words": "handball lanzar",
+      "firstWords": ""
+    },
+    {
+      "id": "goggles",
+      "name": "Antiparras",
+      "words": "nadar esquí natación",
+      "firstWords": ""
+    },
+    {
+      "id": "timer",
+      "name": "Cronómetro",
+      "words": "tiempo intervalos hiit pomodoro",
+      "firstWords": ""
+    },
+    {
+      "id": "heartbeat",
+      "name": "Latido",
+      "words": "cardio pulso salud",
+      "firstWords": ""
+    },
+    {
+      "id": "medal",
+      "name": "Medalla",
+      "words": "ganar premio logro",
+      "firstWords": ""
+    },
+    {
+      "id": "trophy",
+      "name": "Trofeo",
+      "words": "ganar premio copa logro",
+      "firstWords": ""
+    },
+    {
+      "id": "target",
+      "name": "Blanco",
+      "words": "objetivo meta foco puntería",
+      "firstWords": ""
+    },
+    {
+      "id": "flagCheckered",
+      "name": "Bandera a cuadros",
+      "words": "meta llegada carrera",
+      "firstWords": ""
+    },
+    {
+      "id": "drop",
+      "name": "Gota de agua",
+      "words": "agua tomar beber hidratarse",
+      "firstWords": "agua hidratarme hidratarse"
+    },
+    {
+      "id": "waterGlass",
+      "name": "Vaso de agua",
+      "words": "agua tomar beber hidratarse",
+      "firstWords": ""
+    },
+    {
+      "id": "apple",
+      "name": "Manzana",
+      "words": "fruta sano",
+      "firstWords": "fruta frutas"
+    },
+    {
+      "id": "citrus",
+      "name": "Rodaja de cítrico",
+      "words": "naranja limón fruta vitamina",
+      "firstWords": ""
+    },
+    {
+      "id": "cherries",
+      "name": "Cerezas",
+      "words": "fruta",
+      "firstWords": ""
+    },
+    {
+      "id": "avocado",
+      "name": "Palta",
+      "words": "aguacate sano tostada",
+      "firstWords": ""
+    },
+    {
+      "id": "carrot",
+      "name": "Zanahoria",
+      "words": "verduras vegetales sano",
+      "firstWords": "verdura verduras"
+    },
+    {
+      "id": "salad",
+      "name": "Bol de comida",
+      "words": "ensalada sano almuerzo arroz",
+      "firstWords": "almuerzo dieta sano saludable"
+    },
+    {
+      "id": "soup",
+      "name": "Sopa",
+      "words": "caliente cena caldo",
+      "firstWords": ""
+    },
+    {
+      "id": "egg",
+      "name": "Huevo frito",
+      "words": "desayuno proteína",
+      "firstWords": "desayunar desayuno proteína"
+    },
+    {
+      "id": "fish",
+      "name": "Pez",
+      "words": "pescado omega",
+      "firstWords": ""
+    },
+    {
+      "id": "shrimp",
+      "name": "Camarón",
+      "words": "langostino mariscos",
+      "firstWords": ""
+    },
+    {
+      "id": "mushroom",
+      "name": "Hongo",
+      "words": "champiñón vegetales",
+      "firstWords": ""
+    },
+    {
+      "id": "pepper",
+      "name": "Ají picante",
+      "words": "chile picante",
+      "firstWords": ""
+    },
+    {
+      "id": "cheese",
+      "name": "Queso",
+      "words": "lácteos",
+      "firstWords": ""
+    },
+    {
+      "id": "bread",
+      "name": "Pan",
+      "words": "hornear harina hidratos",
+      "firstWords": ""
+    },
+    {
+      "id": "grains",
+      "name": "Trigo",
+      "words": "fibra cereal avena",
+      "firstWords": ""
+    },
+    {
+      "id": "noGluten",
+      "name": "Sin gluten",
+      "words": "celíaco harina tacc",
+      "firstWords": ""
+    },
+    {
+      "id": "onigiri",
+      "name": "Onigiri",
+      "words": "arroz japonés",
+      "firstWords": ""
+    },
+    {
+      "id": "hamburger",
+      "name": "Hamburguesa",
+      "words": "comida rápida chatarra",
+      "firstWords": ""
+    },
+    {
+      "id": "pizza",
+      "name": "Pizza",
+      "words": "comida rápida porción",
+      "firstWords": ""
+    },
+    {
+      "id": "popcorn",
+      "name": "Pochoclo",
+      "words": "cine palomitas pororó",
+      "firstWords": ""
+    },
+    {
+      "id": "cookie",
+      "name": "Galletita",
+      "words": "azúcar dulce galleta",
+      "firstWords": "azúcar dulces galletitas"
+    },
+    {
+      "id": "cake",
+      "name": "Torta",
+      "words": "azúcar dulce cumpleaños",
+      "firstWords": ""
+    },
+    {
+      "id": "iceCream",
+      "name": "Helado",
+      "words": "azúcar dulce cucurucho",
+      "firstWords": ""
+    },
+    {
+      "id": "popsicle",
+      "name": "Helado de palito",
+      "words": "azúcar dulce palito",
+      "firstWords": ""
+    },
+    {
+      "id": "cup",
+      "name": "Taza caliente",
+      "words": "café té mate desayuno",
+      "firstWords": "café mate"
+    },
+    {
+      "id": "coffeeBean",
+      "name": "Grano de café",
+      "words": "cafeína espresso",
+      "firstWords": ""
+    },
+    {
+      "id": "teaBag",
+      "name": "Saquito de té",
+      "words": "infusión hierbas",
+      "firstWords": "té infusión"
+    },
+    {
+      "id": "glass",
+      "name": "Copa de vino",
+      "words": "alcohol tomar",
+      "firstWords": ""
+    },
+    {
+      "id": "beer",
+      "name": "Cerveza",
+      "words": "alcohol birra pinta tomar",
+      "firstWords": ""
+    },
+    {
+      "id": "bottle",
+      "name": "Botella",
+      "words": "alcohol tomar",
+      "firstWords": ""
+    },
+    {
+      "id": "martini",
+      "name": "Trago",
+      "words": "alcohol cóctel martini tomar",
+      "firstWords": ""
+    },
+    {
+      "id": "noDrop",
+      "name": "Ni una gota",
+      "words": "sin alcohol sobriedad seco",
+      "firstWords": "alcohol"
+    },
+    {
+      "id": "cookingPot",
+      "name": "Olla",
+      "words": "cocinar viandas cena",
+      "firstWords": "cocinar"
+    },
+    {
+      "id": "chefHat",
+      "name": "Gorro de chef",
+      "words": "cocinar receta",
+      "firstWords": ""
+    },
+    {
+      "id": "forkKnife",
+      "name": "Tenedor y cuchillo",
+      "words": "comer comida almuerzo cena ayuno",
+      "firstWords": ""
+    },
+    {
+      "id": "jar",
+      "name": "Frasco",
+      "words": "conserva mermelada fermentar",
+      "firstWords": ""
+    },
+    {
+      "id": "heart",
+      "name": "Corazón",
+      "words": "amor salud autocuidado",
+      "firstWords": ""
+    },
+    {
+      "id": "bed",
+      "name": "Cama",
+      "words": "dormir descansar tender temprano",
+      "firstWords": "dormir cama acostarme siesta"
+    },
+    {
+      "id": "tooth",
+      "name": "Diente",
+      "words": "cepillar hilo dental dentista dientes",
+      "firstWords": "dientes hilo dental corrector"
+    },
+    {
+      "id": "pill",
+      "name": "Pastilla",
+      "words": "medicamento remedio vitamina suplemento",
+      "firstWords": "pastilla pastillas medicación remedios vitamina vitaminas suplementos creatina magnesio"
+    },
+    {
+      "id": "shower",
+      "name": "Ducha",
+      "words": "bañarse fría lavar",
+      "firstWords": "ducha ducharme bañarme"
+    },
+    {
+      "id": "bathtub",
+      "name": "Bañadera",
+      "words": "baño relajar bañarse",
+      "firstWords": ""
+    },
+    {
+      "id": "soap",
+      "name": "Jabón",
+      "words": "lavar crema skincare limpieza",
+      "firstWords": "skincare piel crema"
+    },
+    {
+      "id": "towel",
+      "name": "Toalla",
+      "words": "secar playa",
+      "firstWords": ""
+    },
+    {
+      "id": "hairDryer",
+      "name": "Secador de pelo",
+      "words": "pelo cabello peinar",
+      "firstWords": ""
+    },
+    {
+      "id": "faceMask",
+      "name": "Barbijo",
+      "words": "mascarilla virus",
+      "firstWords": ""
+    },
+    {
+      "id": "bandage",
+      "name": "Curitas",
+      "words": "sanar herida apósito",
+      "firstWords": ""
+    },
+    {
+      "id": "syringe",
+      "name": "Jeringa",
+      "words": "insulina vacuna inyección",
+      "firstWords": ""
+    },
+    {
+      "id": "stethoscope",
+      "name": "Estetoscopio",
+      "words": "médico salud doctor",
+      "firstWords": ""
+    },
+    {
+      "id": "thermometer",
+      "name": "Termómetro",
+      "words": "temperatura fiebre",
+      "firstWords": ""
+    },
+    {
+      "id": "firstAid",
+      "name": "Botiquín",
+      "words": "salud médico",
+      "firstWords": ""
+    },
+    {
+      "id": "eye",
+      "name": "Ojo",
+      "words": "mirar vista descanso gotas",
+      "firstWords": "ojos"
+    },
+    {
+      "id": "eyeglasses",
+      "name": "Anteojos",
+      "words": "leer vista lentes gafas",
+      "firstWords": ""
+    },
+    {
+      "id": "sunglasses",
+      "name": "Anteojos de sol",
+      "words": "verano lentes gafas",
+      "firstWords": ""
+    },
+    {
+      "id": "ear",
+      "name": "Oreja",
+      "words": "escuchar oído",
+      "firstWords": ""
+    },
+    {
+      "id": "hand",
+      "name": "Mano",
+      "words": "uñas hola crema",
+      "firstWords": "uñas"
+    },
+    {
+      "id": "dna",
+      "name": "ADN",
+      "words": "genes ciencia",
+      "firstWords": ""
+    },
+    {
+      "id": "virus",
+      "name": "Virus",
+      "words": "enfermo salud",
+      "firstWords": ""
+    },
+    {
+      "id": "wind",
+      "name": "Viento",
+      "words": "respirar respiración aire",
+      "firstWords": "respirar respiración"
+    },
+    {
+      "id": "cigarette",
+      "name": "Sin cigarrillos",
+      "words": "fumar dejar tabaco pucho",
+      "firstWords": "fumar pucho cigarrillo vapear"
+    },
+    {
+      "id": "toilet",
+      "name": "Inodoro",
+      "words": "baño",
+      "firstWords": ""
+    },
+    {
+      "id": "scales",
+      "name": "Balanza",
+      "words": "equilibrio peso justicia",
+      "firstWords": ""
+    },
+    {
+      "id": "lotus",
+      "name": "Flor de loto",
+      "words": "meditar yoga calma mindfulness",
+      "firstWords": "meditar meditación yoga mindfulness"
+    },
+    {
+      "id": "brain",
+      "name": "Cerebro",
+      "words": "pensar mente memoria terapia",
+      "firstWords": "terapia memoria"
+    },
+    {
+      "id": "headCircuit",
+      "name": "Cabeza despejada",
+      "words": "pensar mente terapia",
+      "firstWords": ""
+    },
+    {
+      "id": "prayer",
+      "name": "Manos en oración",
+      "words": "rezar gracias gratitud fe",
+      "firstWords": "rezar orar oración gratitud agradecer biblia"
+    },
+    {
+      "id": "yinYang",
+      "name": "Yin y yang",
+      "words": "equilibrio calma",
+      "firstWords": ""
+    },
+    {
+      "id": "peace",
+      "name": "Símbolo de la paz",
+      "words": "calma amor",
+      "firstWords": ""
+    },
+    {
+      "id": "smile",
+      "name": "Sonrisa",
+      "words": "feliz ánimo alegría",
+      "firstWords": ""
+    },
+    {
+      "id": "candle",
+      "name": "Vela",
+      "words": "calma noche relajar",
+      "firstWords": ""
+    },
+    {
+      "id": "moon",
+      "name": "Luna",
+      "words": "dormir noche temprano",
+      "firstWords": ""
+    },
+    {
+      "id": "hourglass",
+      "name": "Reloj de arena",
+      "words": "tiempo paciencia esperar",
+      "firstWords": ""
+    },
+    {
+      "id": "clock",
+      "name": "Despertador",
+      "words": "despertar temprano hora",
+      "firstWords": "despertar despertarme levantarme madrugar"
+    },
+    {
+      "id": "sunrise",
+      "name": "Amanecer",
+      "words": "despertar temprano mañana",
+      "firstWords": ""
+    },
+    {
+      "id": "feather",
+      "name": "Pluma",
+      "words": "diario escribir liviano",
+      "firstWords": "diario journaling"
+    },
+    {
+      "id": "quotes",
+      "name": "Comillas",
+      "words": "cita diario palabras",
+      "firstWords": ""
+    },
+    {
+      "id": "spiral",
+      "name": "Espiral",
+      "words": "calma foco",
+      "firstWords": ""
+    },
+    {
+      "id": "puzzle",
+      "name": "Pieza de rompecabezas",
+      "words": "resolver jugar puzzle",
+      "firstWords": ""
+    },
+    {
+      "id": "infinity",
+      "name": "Infinito",
+      "words": "siempre",
+      "firstWords": ""
+    },
+    {
+      "id": "book",
+      "name": "Libro",
+      "words": "leer lectura estudiar",
+      "firstWords": "leer lectura libro estudiar"
+    },
+    {
+      "id": "books",
+      "name": "Libros",
+      "words": "leer estudiar biblioteca",
+      "firstWords": ""
+    },
+    {
+      "id": "notebook",
+      "name": "Cuaderno",
+      "words": "diario escribir notas",
+      "firstWords": ""
+    },
+    {
+      "id": "pencil",
+      "name": "Lápiz",
+      "words": "escribir dibujar estudiar",
+      "firstWords": "dibujar dibujo escribir"
+    },
+    {
+      "id": "penNib",
+      "name": "Pluma fuente",
+      "words": "escribir diario lapicera",
+      "firstWords": ""
+    },
+    {
+      "id": "graduationCap",
+      "name": "Birrete",
+      "words": "estudiar universidad facultad curso",
+      "firstWords": "tarea examen facultad universidad"
+    },
+    {
+      "id": "student",
+      "name": "Estudiante",
+      "words": "estudiar universidad facultad",
+      "firstWords": ""
+    },
+    {
+      "id": "backpack",
+      "name": "Mochila",
+      "words": "escuela colegio estudiar",
+      "firstWords": ""
+    },
+    {
+      "id": "chalkboard",
+      "name": "Clase",
+      "words": "enseñar curso lección",
+      "firstWords": ""
+    },
+    {
+      "id": "presentation",
+      "name": "Presentación",
+      "words": "reunión diapositivas",
+      "firstWords": ""
+    },
+    {
+      "id": "translate",
+      "name": "Idiomas",
+      "words": "idioma inglés aprender estudiar",
+      "firstWords": "inglés francés portugués italiano idioma idiomas duolingo"
+    },
+    {
+      "id": "globe",
+      "name": "Globo terráqueo",
+      "words": "idioma mundo viajar",
+      "firstWords": ""
+    },
+    {
+      "id": "calculator",
+      "name": "Calculadora",
+      "words": "matemática presupuesto",
+      "firstWords": ""
+    },
+    {
+      "id": "ruler",
+      "name": "Regla",
+      "words": "medir diseño",
+      "firstWords": ""
+    },
+    {
+      "id": "atom",
+      "name": "Átomo",
+      "words": "ciencia física",
+      "firstWords": ""
+    },
+    {
+      "id": "flask",
+      "name": "Matraz",
+      "words": "ciencia química laboratorio",
+      "firstWords": ""
+    },
+    {
+      "id": "microscope",
+      "name": "Microscopio",
+      "words": "ciencia biología",
+      "firstWords": ""
+    },
+    {
+      "id": "code",
+      "name": "Código",
+      "words": "programar desarrollo",
+      "firstWords": "programar código"
+    },
+    {
+      "id": "terminal",
+      "name": "Terminal",
+      "words": "programar código desarrollo",
+      "firstWords": ""
+    },
+    {
+      "id": "laptop",
+      "name": "Notebook abierta",
+      "words": "trabajo computadora compu",
+      "firstWords": ""
+    },
+    {
+      "id": "keyboard",
+      "name": "Teclado",
+      "words": "escribir tipear computadora",
+      "firstWords": ""
+    },
+    {
+      "id": "robot",
+      "name": "Robot",
+      "words": "ia tecnología",
+      "firstWords": ""
+    },
+    {
+      "id": "briefcase",
+      "name": "Maletín",
+      "words": "trabajo oficina",
+      "firstWords": "trabajar trabajo"
+    },
+    {
+      "id": "calendar",
+      "name": "Calendario",
+      "words": "planificar fecha agenda",
+      "firstWords": "planificar planear organizar agenda"
+    },
+    {
+      "id": "clipboard",
+      "name": "Portapapeles",
+      "words": "planificar lista",
+      "firstWords": ""
+    },
+    {
+      "id": "checklist",
+      "name": "Lista de tareas",
+      "words": "pendientes tareas planificar",
+      "firstWords": "pendientes"
+    },
+    {
+      "id": "chart",
+      "name": "Gráfico",
+      "words": "crecer invertir números",
+      "firstWords": ""
+    },
+    {
+      "id": "magnifier",
+      "name": "Lupa",
+      "words": "buscar investigar",
+      "firstWords": ""
+    },
+    {
+      "id": "inbox",
+      "name": "Bandeja de entrada",
+      "words": "correo mail cero",
+      "firstWords": "mail mails correo"
+    },
+    {
+      "id": "envelope",
+      "name": "Sobre",
+      "words": "correo mail carta",
+      "firstWords": ""
+    },
+    {
+      "id": "paperPlane",
+      "name": "Avioncito de papel",
+      "words": "enviar mensaje",
+      "firstWords": ""
+    },
+    {
+      "id": "newspaper",
+      "name": "Diario",
+      "words": "noticias leer periódico",
+      "firstWords": ""
+    },
+    {
+      "id": "bulb",
+      "name": "Lamparita",
+      "words": "idea luz",
+      "firstWords": ""
+    },
+    {
+      "id": "phone",
+      "name": "Teléfono",
+      "words": "llamar pantalla celular",
+      "firstWords": "llamar"
+    },
+    {
+      "id": "noPhone",
+      "name": "Sin celular",
+      "words": "pantalla redes sociales teléfono",
+      "firstWords": "celular celu teléfono pantalla pantallas redes instagram tiktok"
+    },
+    {
+      "id": "note",
+      "name": "Nota musical",
+      "words": "música practicar cantar",
+      "firstWords": ""
+    },
+    {
+      "id": "guitar",
+      "name": "Guitarra",
+      "words": "música practicar",
+      "firstWords": "guitarra"
+    },
+    {
+      "id": "piano",
+      "name": "Piano",
+      "words": "música practicar teclas",
+      "firstWords": "piano"
+    },
+    {
+      "id": "microphone",
+      "name": "Micrófono",
+      "words": "cantar podcast",
+      "firstWords": "cantar"
+    },
+    {
+      "id": "headphones",
+      "name": "Auriculares",
+      "words": "música podcast escuchar",
+      "firstWords": "música podcast"
+    },
+    {
+      "id": "metronome",
+      "name": "Metrónomo",
+      "words": "música ritmo practicar",
+      "firstWords": ""
+    },
+    {
+      "id": "vinyl",
+      "name": "Vinilo",
+      "words": "música disco",
+      "firstWords": ""
+    },
+    {
+      "id": "cassette",
+      "name": "Casete",
+      "words": "música cinta retro",
+      "firstWords": ""
+    },
+    {
+      "id": "radio",
+      "name": "Radio",
+      "words": "música noticias",
+      "firstWords": ""
+    },
+    {
+      "id": "podcast",
+      "name": "Transmisión",
+      "words": "podcast emitir",
+      "firstWords": ""
+    },
+    {
+      "id": "brush",
+      "name": "Pincel",
+      "words": "pintar arte dibujar",
+      "firstWords": ""
+    },
+    {
+      "id": "palette",
+      "name": "Paleta de pintor",
+      "words": "pintar arte dibujar",
+      "firstWords": "pintar pintura"
+    },
+    {
+      "id": "camera",
+      "name": "Cámara",
+      "words": "foto fotografía",
+      "firstWords": "fotos foto fotografía"
+    },
+    {
+      "id": "videoCamera",
+      "name": "Filmadora",
+      "words": "filmar grabar video",
+      "firstWords": ""
+    },
+    {
+      "id": "film",
+      "name": "Claqueta",
+      "words": "película cine serie",
+      "firstWords": "película"
+    },
+    {
+      "id": "television",
+      "name": "Televisor",
+      "words": "tele tv serie película",
+      "firstWords": ""
+    },
+    {
+      "id": "controller",
+      "name": "Joystick",
+      "words": "videojuegos jugar play",
+      "firstWords": "videojuegos play"
+    },
+    {
+      "id": "dice",
+      "name": "Dado",
+      "words": "juego de mesa jugar",
+      "firstWords": ""
+    },
+    {
+      "id": "cards",
+      "name": "Cartas",
+      "words": "juego jugar naipes truco",
+      "firstWords": ""
+    },
+    {
+      "id": "chess",
+      "name": "Estrategia",
+      "words": "plan juego ajedrez",
+      "firstWords": ""
+    },
+    {
+      "id": "lego",
+      "name": "Ladrillo de encastre",
+      "words": "jugar construir chicos bloques",
+      "firstWords": ""
+    },
+    {
+      "id": "kite",
+      "name": "Molinete",
+      "words": "jugar viento",
+      "firstWords": ""
+    },
+    {
+      "id": "yarn",
+      "name": "Ovillo",
+      "words": "tejer crochet lana",
+      "firstWords": ""
+    },
+    {
+      "id": "needle",
+      "name": "Aguja",
+      "words": "coser bordar",
+      "firstWords": ""
+    },
+    {
+      "id": "scissors",
+      "name": "Tijeras",
+      "words": "manualidades pelo cortar",
+      "firstWords": ""
+    },
+    {
+      "id": "magicWand",
+      "name": "Varita mágica",
+      "words": "magia truco",
+      "firstWords": ""
+    },
+    {
+      "id": "mask",
+      "name": "Máscara de teatro",
+      "words": "teatro actuar",
+      "firstWords": ""
+    },
+    {
+      "id": "discoBall",
+      "name": "Bola de espejos",
+      "words": "bailar fiesta boliche",
+      "firstWords": "bailar baile"
+    },
+    {
+      "id": "ticket",
+      "name": "Entrada",
+      "words": "cine recital show boleto",
+      "firstWords": ""
+    },
+    {
+      "id": "confetti",
+      "name": "Papel picado",
+      "words": "fiesta festejar",
+      "firstWords": ""
+    },
+    {
+      "id": "balloon",
+      "name": "Globo",
+      "words": "fiesta cumpleaños",
+      "firstWords": ""
+    },
+    {
+      "id": "champagne",
+      "name": "Champán",
+      "words": "fiesta festejar brindis",
+      "firstWords": ""
+    },
+    {
+      "id": "cheers",
+      "name": "Brindis",
+      "words": "fiesta amigos salud",
+      "firstWords": ""
+    },
+    {
+      "id": "house",
+      "name": "Casa",
+      "words": "hogar ordenar familia",
+      "firstWords": ""
+    },
+    {
+      "id": "broom",
+      "name": "Escoba",
+      "words": "limpiar barrer ordenar",
+      "firstWords": "limpiar limpieza ordenar barrer"
+    },
+    {
+      "id": "sprayBottle",
+      "name": "Rociador",
+      "words": "limpiar ordenar",
+      "firstWords": "platos"
+    },
+    {
+      "id": "washingMachine",
+      "name": "Lavarropas",
+      "words": "lavar ropa",
+      "firstWords": "ropa lavarropas"
+    },
+    {
+      "id": "hanger",
+      "name": "Percha",
+      "words": "ropa placard",
+      "firstWords": ""
+    },
+    {
+      "id": "shirt",
+      "name": "Remera",
+      "words": "ropa planchar camiseta",
+      "firstWords": ""
+    },
+    {
+      "id": "pants",
+      "name": "Pantalón",
+      "words": "ropa",
+      "firstWords": ""
+    },
+    {
+      "id": "dress",
+      "name": "Vestido",
+      "words": "ropa",
+      "firstWords": ""
+    },
+    {
+      "id": "sock",
+      "name": "Media",
+      "words": "ropa calcetín",
+      "firstWords": ""
+    },
+    {
+      "id": "trash",
+      "name": "Tacho",
+      "words": "basura descartar",
+      "firstWords": "basura"
+    },
+    {
+      "id": "recycle",
+      "name": "Reciclaje",
+      "words": "ambiente basura reciclar",
+      "firstWords": ""
+    },
+    {
+      "id": "basket",
+      "name": "Canasta",
+      "words": "compras mercado feria",
+      "firstWords": "compras supermercado"
+    },
+    {
+      "id": "cart",
+      "name": "Changuito",
+      "words": "compras supermercado carrito",
+      "firstWords": ""
+    },
+    {
+      "id": "couch",
+      "name": "Sillón de tres",
+      "words": "descansar relajar sofá",
+      "firstWords": ""
+    },
+    {
+      "id": "armchair",
+      "name": "Sillón",
+      "words": "descansar relajar",
+      "firstWords": ""
+    },
+    {
+      "id": "lamp",
+      "name": "Lámpara",
+      "words": "luz noche velador",
+      "firstWords": ""
+    },
+    {
+      "id": "hammer",
+      "name": "Martillo",
+      "words": "arreglar construir",
+      "firstWords": ""
+    },
+    {
+      "id": "wrench",
+      "name": "Llave inglesa",
+      "words": "arreglar reparar",
+      "firstWords": ""
+    },
+    {
+      "id": "screwdriver",
+      "name": "Destornillador",
+      "words": "arreglar reparar",
+      "firstWords": ""
+    },
+    {
+      "id": "paintRoller",
+      "name": "Rodillo",
+      "words": "pintar paredes",
+      "firstWords": ""
+    },
+    {
+      "id": "door",
+      "name": "Puerta",
+      "words": "salir",
+      "firstWords": ""
+    },
+    {
+      "id": "key",
+      "name": "Llave",
+      "words": "abrir casa",
+      "firstWords": ""
+    },
+    {
+      "id": "lock",
+      "name": "Candado",
+      "words": "privacidad límite",
+      "firstWords": ""
+    },
+    {
+      "id": "mailbox",
+      "name": "Buzón",
+      "words": "carta correo",
+      "firstWords": ""
+    },
+    {
+      "id": "bell",
+      "name": "Campana",
+      "words": "recordatorio timbre",
+      "firstWords": ""
+    },
+    {
+      "id": "flower",
+      "name": "Flor",
+      "words": "planta jardín",
+      "firstWords": ""
+    },
+    {
+      "id": "tulip",
+      "name": "Tulipán",
+      "words": "planta jardín flor",
+      "firstWords": ""
+    },
+    {
+      "id": "leaf",
+      "name": "Hoja",
+      "words": "planta verde vegano",
+      "firstWords": ""
+    },
+    {
+      "id": "sprout",
+      "name": "Brote",
+      "words": "planta crecer semilla",
+      "firstWords": ""
+    },
+    {
+      "id": "pottedPlant",
+      "name": "Planta en maceta",
+      "words": "regar jardín",
+      "firstWords": "plantas planta regar jardín"
+    },
+    {
+      "id": "cactus",
+      "name": "Cactus",
+      "words": "planta regar",
+      "firstWords": ""
+    },
+    {
+      "id": "clover",
+      "name": "Trébol",
+      "words": "suerte",
+      "firstWords": ""
+    },
+    {
+      "id": "tree",
+      "name": "Árbol",
+      "words": "parque afuera",
+      "firstWords": ""
+    },
+    {
+      "id": "evergreen",
+      "name": "Pino",
+      "words": "bosque afuera",
+      "firstWords": ""
+    },
+    {
+      "id": "palmTree",
+      "name": "Palmera",
+      "words": "playa vacaciones",
+      "firstWords": ""
+    },
+    {
+      "id": "acorn",
+      "name": "Bellota",
+      "words": "ahorrar otoño",
+      "firstWords": ""
+    },
+    {
+      "id": "sun",
+      "name": "Sol",
+      "words": "mañana vitamina afuera luz",
+      "firstWords": "sol protector"
+    },
+    {
+      "id": "cloud",
+      "name": "Nube",
+      "words": "clima cielo",
+      "firstWords": ""
+    },
+    {
+      "id": "rain",
+      "name": "Lluvia",
+      "words": "clima",
+      "firstWords": ""
+    },
+    {
+      "id": "umbrella",
+      "name": "Paraguas",
+      "words": "lluvia",
+      "firstWords": ""
+    },
+    {
+      "id": "rainbow",
+      "name": "Arcoíris",
+      "words": "orgullo esperanza",
+      "firstWords": ""
+    },
+    {
+      "id": "snowflake",
+      "name": "Copo de nieve",
+      "words": "frío invierno hielo",
+      "firstWords": ""
+    },
+    {
+      "id": "bolt",
+      "name": "Rayo",
+      "words": "energía potencia",
+      "firstWords": ""
+    },
+    {
+      "id": "flame",
+      "name": "Fuego",
+      "words": "calorías racha calor",
+      "firstWords": ""
+    },
+    {
+      "id": "campfire",
+      "name": "Fogata",
+      "words": "acampar afuera",
+      "firstWords": ""
+    },
+    {
+      "id": "wave",
+      "name": "Olas",
+      "words": "mar surf nadar",
+      "firstWords": ""
+    },
+    {
+      "id": "paw",
+      "name": "Huella",
+      "words": "perro gato mascota pasear",
+      "firstWords": ""
+    },
+    {
+      "id": "dog",
+      "name": "Perro",
+      "words": "pasear mascota",
+      "firstWords": "perro perra"
+    },
+    {
+      "id": "cat",
+      "name": "Gato",
+      "words": "mascota piedras",
+      "firstWords": "gato gata piedras"
+    },
+    {
+      "id": "rabbit",
+      "name": "Conejo",
+      "words": "mascota",
+      "firstWords": ""
+    },
+    {
+      "id": "bird",
+      "name": "Pájaro",
+      "words": "mascota naturaleza",
+      "firstWords": ""
+    },
+    {
+      "id": "butterfly",
+      "name": "Mariposa",
+      "words": "cambio naturaleza",
+      "firstWords": ""
+    },
+    {
+      "id": "horse",
+      "name": "Caballo",
+      "words": "montar cabalgar",
+      "firstWords": ""
+    },
+    {
+      "id": "cow",
+      "name": "Vaca",
+      "words": "leche campo",
+      "firstWords": ""
+    },
+    {
+      "id": "bug",
+      "name": "Escarabajo",
+      "words": "insecto bicho",
+      "firstWords": ""
+    },
+    {
+      "id": "bone",
+      "name": "Hueso",
+      "words": "perro calcio",
+      "firstWords": ""
+    },
+    {
+      "id": "coin",
+      "name": "Moneda",
+      "words": "plata dinero ahorrar",
+      "firstWords": "plata dinero gastos presupuesto"
+    },
+    {
+      "id": "piggyBank",
+      "name": "Alcancía",
+      "words": "ahorrar plata dinero",
+      "firstWords": "ahorrar ahorro"
+    },
+    {
+      "id": "banknote",
+      "name": "Billete",
+      "words": "plata dinero efectivo",
+      "firstWords": ""
+    },
+    {
+      "id": "wallet",
+      "name": "Billetera",
+      "words": "plata dinero presupuesto",
+      "firstWords": ""
+    },
+    {
+      "id": "creditCard",
+      "name": "Tarjeta",
+      "words": "plata gastar pagar",
+      "firstWords": ""
+    },
+    {
+      "id": "receipt",
+      "name": "Recibo",
+      "words": "gastos presupuesto ticket",
+      "firstWords": ""
+    },
+    {
+      "id": "noSpending",
+      "name": "Sin gastos",
+      "words": "ahorrar plata compras",
+      "firstWords": ""
+    },
+    {
+      "id": "shoppingBag",
+      "name": "Bolsa de compras",
+      "words": "comprar tienda",
+      "firstWords": ""
+    },
+    {
+      "id": "handCoins",
+      "name": "Dar dinero",
+      "words": "donar pagar ahorrar",
+      "firstWords": ""
+    },
+    {
+      "id": "safe",
+      "name": "Caja fuerte",
+      "words": "ahorrar plata",
+      "firstWords": ""
+    },
+    {
+      "id": "diamond",
+      "name": "Diamante",
+      "words": "valor lujo",
+      "firstWords": ""
+    },
+    {
+      "id": "bubble",
+      "name": "Globo de diálogo",
+      "words": "hablar charlar mensaje",
+      "firstWords": "hablar charlar"
+    },
+    {
+      "id": "friends",
+      "name": "Amigos",
+      "words": "gente social familia",
+      "firstWords": "amigos amigas familia"
+    },
+    {
+      "id": "handshake",
+      "name": "Apretón de manos",
+      "words": "trato amigo",
+      "firstWords": ""
+    },
+    {
+      "id": "handHeart",
+      "name": "Mano con corazón",
+      "words": "voluntariado cuidar dar amable",
+      "firstWords": "voluntariado ayudar"
+    },
+    {
+      "id": "waving",
+      "name": "Mano que saluda",
+      "words": "hola llamar saludar",
+      "firstWords": ""
+    },
+    {
+      "id": "clapping",
+      "name": "Aplauso",
+      "words": "felicitar bien",
+      "firstWords": ""
+    },
+    {
+      "id": "thumbsUp",
+      "name": "Pulgar arriba",
+      "words": "bien me gusta",
+      "firstWords": ""
+    },
+    {
+      "id": "baby",
+      "name": "Bebé",
+      "words": "hijo hija nene nena",
+      "firstWords": "hijo hija hijos hijas bebé nene nena"
+    },
+    {
+      "id": "stroller",
+      "name": "Cochecito",
+      "words": "bebé hijo hija",
+      "firstWords": ""
+    },
+    {
+      "id": "gift",
+      "name": "Regalo",
+      "words": "cumpleaños obsequio",
+      "firstWords": ""
+    },
+    {
+      "id": "megaphone",
+      "name": "Megáfono",
+      "words": "hablar anunciar",
+      "firstWords": ""
+    },
+    {
+      "id": "plane",
+      "name": "Avión",
+      "words": "viajar vacaciones vuelo",
+      "firstWords": ""
+    },
+    {
+      "id": "suitcase",
+      "name": "Valija",
+      "words": "viajar vacaciones",
+      "firstWords": ""
+    },
+    {
+      "id": "map",
+      "name": "Mapa",
+      "words": "viajar explorar",
+      "firstWords": ""
+    },
+    {
+      "id": "mapPin",
+      "name": "Marcador de mapa",
+      "words": "lugar visitar",
+      "firstWords": ""
+    },
+    {
+      "id": "compass",
+      "name": "Brújula",
+      "words": "explorar rumbo",
+      "firstWords": ""
+    },
+    {
+      "id": "signpost",
+      "name": "Cartel indicador",
+      "words": "dirección camino",
+      "firstWords": ""
+    },
+    {
+      "id": "road",
+      "name": "Ruta",
+      "words": "manejar viaje",
+      "firstWords": ""
+    },
+    {
+      "id": "car",
+      "name": "Auto",
+      "words": "manejar coche",
+      "firstWords": ""
+    },
+    {
+      "id": "bus",
+      "name": "Colectivo",
+      "words": "transporte ómnibus micro",
+      "firstWords": ""
+    },
+    {
+      "id": "train",
+      "name": "Tren",
+      "words": "transporte subte",
+      "firstWords": ""
+    },
+    {
+      "id": "motorcycle",
+      "name": "Moto",
+      "words": "manejar",
+      "firstWords": ""
+    },
+    {
+      "id": "scooter",
+      "name": "Monopatín",
+      "words": "andar",
+      "firstWords": ""
+    },
+    {
+      "id": "gasPump",
+      "name": "Surtidor",
+      "words": "auto nafta",
+      "firstWords": ""
+    },
+    {
+      "id": "boat",
+      "name": "Velero",
+      "words": "mar navegar barco",
+      "firstWords": ""
+    },
+    {
+      "id": "anchor",
+      "name": "Ancla",
+      "words": "mar firme",
+      "firstWords": ""
+    },
+    {
+      "id": "lighthouse",
+      "name": "Faro",
+      "words": "mar guía",
+      "firstWords": ""
+    },
+    {
+      "id": "island",
+      "name": "Isla",
+      "words": "playa vacaciones",
+      "firstWords": ""
+    },
+    {
+      "id": "tent",
+      "name": "Carpa",
+      "words": "acampar afuera camping",
+      "firstWords": ""
+    },
+    {
+      "id": "parachute",
+      "name": "Paracaídas",
+      "words": "saltar aventura",
+      "firstWords": ""
+    },
+    {
+      "id": "rocket",
+      "name": "Cohete",
+      "words": "lanzar proyecto empezar",
+      "firstWords": "proyecto"
+    },
+    {
+      "id": "planet",
+      "name": "Planeta",
+      "words": "espacio astronomía",
+      "firstWords": ""
+    },
+    {
+      "id": "star",
+      "name": "Estrella",
+      "words": "favorito meta",
+      "firstWords": ""
+    },
+    {
+      "id": "shootingStar",
+      "name": "Estrella fugaz",
+      "words": "deseo sueño",
+      "firstWords": ""
+    },
+    {
+      "id": "sparkle",
+      "name": "Destello",
+      "words": "brillo nuevo limpio",
+      "firstWords": ""
+    },
+    {
+      "id": "crown",
+      "name": "Corona",
+      "words": "mejor reina rey",
+      "firstWords": ""
+    },
+    {
+      "id": "flag",
+      "name": "Bandera",
+      "words": "meta hito",
+      "firstWords": ""
+    },
+    {
+      "id": "shield",
+      "name": "Escudo",
+      "words": "proteger límite",
+      "firstWords": ""
+    },
+    {
+      "id": "prohibit",
+      "name": "Prohibido",
+      "words": "dejar parar evitar",
+      "firstWords": ""
+    },
+    {
+      "id": "power",
+      "name": "Botón de encendido",
+      "words": "apagar desconectar",
+      "firstWords": ""
+    },
+    {
+      "id": "plug",
+      "name": "Enchufe",
+      "words": "cargar desconectar",
+      "firstWords": ""
+    },
+    {
+      "id": "battery",
+      "name": "Batería",
+      "words": "energía descanso cargar",
+      "firstWords": ""
+    },
+    {
+      "id": "cross",
+      "name": "Cruz",
+      "words": "fe iglesia rezar",
+      "firstWords": ""
+    },
+    {
+      "id": "crescent",
+      "name": "Luna creciente y estrella",
+      "words": "fe islam rezar",
+      "firstWords": ""
+    },
+    {
+      "id": "starOfDavid",
+      "name": "Estrella de David",
+      "words": "fe judaísmo rezar",
+      "firstWords": ""
+    },
+    {
+      "id": "church",
+      "name": "Iglesia",
+      "words": "fe misa rezar",
+      "firstWords": ""
+    },
+    {
+      "id": "mosque",
+      "name": "Mezquita",
+      "words": "fe islam rezar",
+      "firstWords": ""
+    },
+    {
+      "id": "synagogue",
+      "name": "Sinagoga",
+      "words": "fe judaísmo rezar",
+      "firstWords": ""
+    },
+    {
+      "id": "skull",
+      "name": "Calavera",
+      "words": "dejar peligro",
+      "firstWords": ""
+    },
+    {
+      "id": "ghost",
+      "name": "Fantasma",
+      "words": "miedo halloween",
+      "firstWords": ""
+    }
+  ]
+}

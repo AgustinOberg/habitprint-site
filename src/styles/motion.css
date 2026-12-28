@@ -1,0 +1,41 @@
+/* Whoever asks for less motion gets the same page, already printed. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 120ms !important;
+    transition-property: opacity, color, background-color !important;
+  }
+
+  .finger {
+    display: none;
+  }
+
+  .timer {
+    height: auto;
+  }
+
+  .timer-stage {
+    position: static;
+  }
+}
+
+/* Without scripts the pages stand still, and nothing waits for a press that can't come. */
+html:not(.is-live) .timer {
+  height: auto;
+}
+
+html:not(.is-live) .year {
+  padding-bottom: clamp(72px, 9vw, 150px);
+}
+
+html:not(.is-live) :is(.pad, .quilt, .year [data-year-again], .inks) {
+  display: none;
+}

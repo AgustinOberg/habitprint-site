@@ -1,0 +1,173 @@
+.seal {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  color: var(--ink);
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.seal > svg {
+  width: 100%;
+  transition: transform 260ms var(--fall);
+}
+
+button.seal:active > svg {
+  transform: scale(0.84);
+  transition: transform 120ms ease-out;
+}
+
+.seal-ring {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+}
+
+.seal-arc {
+  transition: stroke-width 220ms var(--out);
+}
+
+.seal-arc.is-inked {
+  stroke-width: 6px;
+}
+
+.seal-ghost {
+  fill: var(--tint);
+  transition: fill 260ms;
+}
+
+/* A day of many times fills its stamp little by little. */
+.seal-level {
+  clip-path: inset(calc(100% - var(--level, 0) * 100%) 0 0);
+  transition: clip-path 420ms var(--out);
+}
+
+.seal-disc,
+.seal-badge,
+.seal-carving {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.seal-carving,
+.seal-margin,
+.seal-check {
+  fill: var(--paper);
+}
+
+.seal-check {
+  fill: none;
+  stroke: var(--paper);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1;
+}
+
+/* Until the day is done there is no disc. */
+.seal-disc,
+.seal-badge {
+  opacity: 0;
+  transform: scale(0.3);
+  transition:
+    opacity 140ms,
+    transform 200ms var(--out);
+}
+
+.seal[aria-pressed='true'] :is(.seal-disc, .seal-badge),
+.seal[data-done] :is(.seal-disc, .seal-badge) {
+  opacity: 1;
+  transform: none;
+}
+
+.seal[aria-pressed='true'] .seal-ring,
+.seal[data-done] .seal-ring {
+  opacity: 0;
+}
+
+.seal.is-landing > svg {
+  animation: hop 550ms var(--out);
+}
+
+.seal.is-landing[aria-pressed='true'] .seal-disc {
+  animation: land 460ms var(--fall);
+}
+
+.seal.is-landing[aria-pressed='true'] .seal-carving {
+  animation: untwist 520ms var(--fall);
+}
+
+.seal.is-landing[aria-pressed='true'] .seal-badge {
+  animation: land 420ms 140ms var(--fall) backwards;
+}
+
+.seal.is-landing[aria-pressed='true'] .seal-check {
+  animation: write 240ms 260ms ease-out backwards;
+}
+
+.is-hopping > svg,
+b.is-hopping {
+  animation: hop 550ms var(--out);
+}
+
+.seal.is-carved .seal-ghost,
+.seal.is-carved .seal-carving {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: untwist 360ms var(--fall);
+}
+
+/* The one that asks to be pressed breathes until it is. */
+.seal.is-waiting .seal-open {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: breathe 2.4s ease-in-out infinite;
+}
+
+@keyframes hop {
+  0% {
+    transform: scale(1);
+  }
+  25% {
+    transform: scale(1.2);
+  }
+  60% {
+    transform: scale(0.94);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes land {
+  from {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+}
+
+@keyframes untwist {
+  from {
+    transform: rotate(-28deg) scale(0.8);
+  }
+}
+
+@keyframes write {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes breathe {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.07);
+  }
+}

@@ -1,0 +1,343 @@
+.help {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 36px 6vw;
+  padding: clamp(72px, 9vw, 150px) var(--side);
+}
+
+.questions details {
+  border-bottom: 3px solid var(--ink);
+}
+
+.questions summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 72px;
+  padding-block: 14px;
+  font: 400 clamp(1.15rem, 1.7vw, 1.6rem) / 1.2 var(--display);
+  list-style: none;
+}
+
+.questions summary::-webkit-details-marker {
+  display: none;
+}
+
+/* An open day, and a done one. */
+.questions summary::after {
+  content: '';
+  flex: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 3px var(--ink);
+  transition: box-shadow 260ms var(--out);
+}
+
+.questions details[open] summary::after {
+  box-shadow: inset 0 0 0 13px var(--ink);
+}
+
+.questions p {
+  max-width: 42em;
+  padding: 0 46px 26px 0;
+}
+
+.start-stage {
+  display: grid;
+  grid-template-columns: clamp(200px, 24vw, 420px) 1fr;
+  gap: 6vw;
+  align-items: center;
+  padding: clamp(72px, 9vw, 150px) var(--side);
+}
+
+.start .huge {
+  font-size: clamp(3rem, 9vw, 11rem);
+}
+
+.start-words {
+  display: grid;
+  gap: 28px;
+  min-width: 0;
+}
+
+/* The bar of the app, grown until it is the end of the page. */
+.slab {
+  display: grid;
+  justify-items: center;
+  padding: clamp(48px, 6vw, 96px) var(--side);
+  border-radius: clamp(36px, 5vw, 80px) clamp(36px, 5vw, 80px) 0 0;
+  background: #0b0b0c;
+  color: #fff;
+  text-align: center;
+}
+
+.slab .stores {
+  gap: 24px;
+}
+
+.slab .stores-links {
+  justify-content: center;
+  gap: 16px;
+}
+
+.slab .cta {
+  min-height: clamp(72px, 7vw, 104px);
+  padding: 0 clamp(28px, 3.4vw, 52px) 0 clamp(22px, 2.8vw, 42px);
+  font-size: clamp(18px, 1.9vw, 28px);
+}
+
+.slab .cta-icon {
+  width: clamp(26px, 2.4vw, 36px);
+}
+
+.is-live .slab .cta {
+  opacity: 0;
+}
+
+.is-live .slab.has-landed .cta {
+  opacity: 1;
+  animation: print-word 480ms var(--out) backwards;
+}
+
+.is-live .slab.has-landed .cta + .cta {
+  animation-delay: 140ms;
+}
+
+.is-live .slab.has-landed .cta-arrow {
+  animation: drop 720ms 620ms var(--out);
+}
+
+footer {
+  background: #0b0b0c;
+  color: #fff;
+}
+
+.paper-week {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+}
+
+.paper-week span {
+  padding: 22%;
+}
+
+.footer-words {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px 6vw;
+  padding: 36px var(--side) calc(40px + env(safe-area-inset-bottom));
+}
+
+.footer-words p:first-child {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 26px;
+}
+
+.footer-words a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.footer-words .small {
+  max-width: 46em;
+  align-self: center;
+  color: #9b9ba0;
+}
+
+/* The bar at the bottom of the app. */
+.pad {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: var(--pad-height);
+  padding: 10px var(--side) calc(10px + env(safe-area-inset-bottom));
+  border-radius: 28px 28px 0 0;
+  background: #0b0b0c;
+  color: #fff;
+  visibility: hidden;
+  transform: translateY(105%);
+  transition:
+    transform 420ms var(--out),
+    visibility 0s 420ms;
+}
+
+.pad.is-shown {
+  visibility: visible;
+  transform: none;
+  transition: transform 420ms var(--out);
+}
+
+.pad-name {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  line-height: 1.25;
+}
+
+.pad-icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 22%;
+}
+
+.pad-icon .print {
+  width: 32px;
+}
+
+.pad-name :is(b, small) {
+  display: block;
+}
+
+.pad-name b {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 18px;
+}
+
+.pad-name small {
+  font-size: 14px;
+  color: #b9b9be;
+}
+
+.pad .cta {
+  min-height: 54px;
+  padding: 0 26px 0 18px;
+  gap: 10px;
+}
+
+.pad .cta-icon {
+  width: 22px;
+}
+
+@media (max-width: 760px) {
+  .help {
+    grid-template-columns: 1fr;
+  }
+
+  .start-stage {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .start .seal {
+    width: 48vw;
+  }
+
+  .start .huge {
+    font-size: 15vw;
+  }
+
+  .slab .stores {
+    width: 100%;
+  }
+
+  .slab .cta {
+    padding-inline: 10px 16px;
+    font-size: min(18px, 4.3vw);
+  }
+
+  .pad .cta {
+    padding: 0 min(20px, 4.6vw) 0 min(14px, 3.4vw);
+    font-size: min(16px, 4.2vw);
+  }
+
+  /* The icon already has the name, and what it is matters more. */
+  .pad-name b {
+    display: none;
+  }
+
+  .pad-name small {
+    font-weight: 600;
+    font-size: 15px;
+    color: #fff;
+    text-wrap: balance;
+  }
+}
+
+/* The page of the privacy policy, which is only for reading. */
+.reading {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 40px 24px 96px;
+}
+
+.reading h1,
+.reading h2 {
+  font-family: var(--display);
+  font-weight: 400;
+  text-wrap: balance;
+}
+
+.reading h1 {
+  margin-bottom: 20px;
+  font-size: clamp(2.4rem, 9vw, 4.2rem);
+  line-height: 1.04;
+}
+
+.reading h2 {
+  margin: 48px 0 12px;
+  font-size: 26px;
+  line-height: 1.2;
+}
+
+.reading p + p,
+.reading ul + p {
+  margin-top: 16px;
+}
+
+.reading ul {
+  margin-top: 12px;
+  padding-left: 20px;
+  list-style: disc;
+}
+
+.reading li + li {
+  margin-top: 8px;
+}
+
+/* The picture of a link. `card.ts` takes a photo of it. */
+.card {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  width: 1200px;
+  height: 630px;
+  padding: 52px 64px 48px;
+}
+
+.card .mark {
+  display: flex;
+  align-items: center;
+  font-size: 30px;
+}
+
+.card .mark svg {
+  width: 44px;
+}
+
+.card .mark span {
+  margin-left: auto;
+}
+
+.card .huge {
+  align-self: center;
+  font-size: 100px;
+}
+
+.card-week {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  align-items: center;
+  gap: 40px;
+}

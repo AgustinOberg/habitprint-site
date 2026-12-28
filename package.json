@@ -1,0 +1,19 @@
+{
+  "name": "habitprint-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun run build.ts",
+    "card": "bun run card.ts",
+    "dev": "bun run serve.ts",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "bun run typecheck && bun run format:check"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.5.0",
+    "prettier": "^3.10.3",
+    "typescript": "7.0.2"
+  }
+}
